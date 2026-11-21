@@ -3,7 +3,7 @@
 I design and build robust software architectures in **C# / .NET** and integrate **AI Agents & LLM workflows** into production environments.
 
 - **🚀 Focus:** .NET Architecture, AI Agent Orchestration & Developer Tooling
-- **🛠️ Core Stack:** C# · .NET / ASP.NET · WPF / XAML · SQL · Redis · Vue.js
+- **🛠️ Core Stack:** C# · .NET / ASP.NET · WPF / XAML · PostgresSQL/SQLServer · Redis · Angular
 - **🤖 AI & Automation:** LLM Agents (Hermes, Ollama, OpenAI API) · Python (AI-assisted workflows) · PowerShell · Bash · Selenium
 - **🌐 Open-Source Contributions:** Active contributor and bug investigator on **[hermes-webui](https://github.com)**, **[VS Code](https://github.com)**, and **[DBeaver](https://github.com)**
 - **📌 Featured Projects:**
