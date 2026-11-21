@@ -1,9 +1,18 @@
-### Hello everyone and welcome to my github profile 👋
+### Hi, I'm Charif 👋 — Software & AI Solutions Engineer
 
-I am a French student in computer science.🖥️🖥️🖥️
+I design and build robust software architectures in **C# / .NET** and integrate **AI Agents & LLM workflows** into production environments.
 
-- **🔭 I am currently working on MultiMonitorGammaControl which applies gamma correction with multiple monitors**
-- **🌱 I am learning C# || WPF/XAML || ASP.NET || REDIS || Bash || PowerShell || Selenium || VueJS || PureCss || Php || SQL**
+- **🚀 Focus:** .NET Architecture, AI Agent Orchestration & Developer Tooling
+- **🛠️ Core Stack:** C# · .NET / ASP.NET · WPF / XAML · SQL · Redis · Vue.js
+- **🤖 AI & Automation:** LLM Agents (Hermes, Ollama, OpenAI API) · Python (AI-assisted workflows) · PowerShell · Bash · Selenium
+- **🌐 Open-Source Contributions:** Active contributor and bug investigator on **[hermes-webui](https://github.com)**, **[VS Code](https://github.com)**, and **[DBeaver](https://github.com)**
+- **📌 Featured Projects:**
+  - **[MultiMonitorGammaControl](https://github.com)** — Windows desktop utility in C# managing hardware-level gamma correction across multi-monitor setups
+  - **[EasySave](https://github.com)** — Enterprise backup software engineered in C#/.NET with full architecture documentation
+
+---
+
+#### 📊 GitHub Activity & Stats
 
 #### 🧑🏾‍💻Top Languages
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CharifMah&theme=gruvbox)
