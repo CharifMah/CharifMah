@@ -18,6 +18,7 @@ I build software in **C# / .NET** and **Angular / TypeScript**, and most of my s
 
 **Projects**
 
+- **Genesia** *(personal project, private)* — a hardcore survival game written in Rust on **Bevy**: a single cube-sphere planet (radial relief, quadtree LOD, Earth-radius scale with local coordinates), a 100 % procedural world, data-driven items, weapons and cities, ECS-driven needs and permadeath, and UI text generated from Fluent catalogues at build time. 23-crate workspace, profiled with **Tracy**, custom dylint lints. This one is for fun — it is where I learn Bevy internals and profiling.
 - **SellMatch** *(private)* — real-estate matching platform, built end to end: business plan and competition analysis, Angular + .NET + PostgreSQL + Redis, a CRUD generator that produces DTO / DAL / API / front-end from the database schema, .NET Aspire orchestration, Jira tracking, GitHub Actions CI/CD, self-hosted Prometheus / Grafana / Loki, Borg backups, VPN-only access. Repo private, happy to walk through it.
 - **[CharifBoard](https://github.com/CharifMah/CharifBoard)** — portfolio, Angular 22 standalone + SCSS, auto-deployed to GitHub Pages by Actions.
 - **[EasySave](https://github.com/CharifMah/EasySave)** — 2024 school project I keep as an architecture exercise: C# / .NET, WPF + MVVM, SignalR remote control, encrypted sequential and parallel backups, unit test projects, Azure Pipelines CI, full technical documentation.
